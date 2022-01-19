@@ -1,5 +1,14 @@
 
 
+##	v11.2.6-1
++	Charis v6.001a
+	-	>ss01,cv19
+
+
+##	v11.2.6-1
++	Fix regression: failure of shs-classical-override since v11.0.1
+
+
 ##	v11.2.2-1
 +	Gentium v6.001a
 	-	>ss01,cv19
