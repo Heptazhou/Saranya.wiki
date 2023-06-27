@@ -1,5 +1,10 @@
 
 
+##	v24.1.4-1
++	Charis v6.200a
+	-	>LnSpcTght,Lit(ss01),cv19
+
+
 ##	v15.5.2-1
 +	Charis v6.101a
 	-	>LnSpcTght,Lit(ss01),cv19
